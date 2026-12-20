@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прогноз погоды</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images.png">
+</head>
+<body class="t-default">
+  <div class="wrap">
+    <h1>Прогноз погоды</h1>
+
+    <form id="searchForm" class="search">
+      <input id="cityInput" type="text" placeholder="Введите город" autocomplete="off">
+      <button type="submit">Найти</button>
+    </form>
+
+    <div class="quick" id="quick">
+      <button type="button" data-city="Бишкек">Бишкек</button>
+      <button type="button" data-city="Ош">Ош</button>
+      <button type="button" data-city="Москва">Москва</button>
+      <button type="button" data-city="Стамбул">Стамбул</button>
+      <button type="button" data-city="Токио">Токио</button>
+      <button type="button" id="randomBtn">🎲 Случайный</button>
+    </div>
+
+    <p id="status" class="status">Введите город и нажмите «Найти».</p>
+
+    <section id="result" class="result hidden">
+      <div class="main">
+        <div class="where">
+          <h2 id="place">—</h2>
+          <p id="desc" class="desc">—</p>
+        </div>
+        <div id="icon" class="icon">☀️</div>
+        <div class="temp"><span id="temp">0</span></div>
+      </div>
+
+      <div class="side">
+        <div class="stats">
+          <div><span>Ощущается</span><b id="feels">—</b></div>
+          <div><span>Ветер</span><b id="wind">—</b></div>
+          <div><span>Влажность</span><b id="humidity">—</b></div>
+          <div><span>Рассвет</span><b id="sunrise">—</b></div>
+          <div><span>Закат</span><b id="sunset">—</b></div>
+        </div>
+
+        <p id="advice" class="advice"></p>
+
+        <h3>Прогноз на 5 дней</h3>
+        <div id="forecast" class="forecast"></div>
+      </div>
+    </section>
+
+    <footer>Данные: Open-Meteo</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
