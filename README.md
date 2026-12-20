@@ -2,7 +2,9 @@
 
 Сайт на HTML, CSS и JavaScript, который показывает погоду в любом городе мира: сейчас и на 5 дней вперёд. Данные берутся из двух API Open-Meteo, ключ не нужен.
 
-**Автор:** Эркинов Атай, группа SCA-25A, колледж Ала-Тоо
+**Автор:** Камилдинов Даниэль, группа CSC-25, колледж Ала-Тоо
+
+![Прогноз погоды](images.png)
 
 ## Возможности
 
@@ -60,6 +62,7 @@ weather/
 ├── index.html   # разметка страницы
 ├── style.css    # стили
 ├── script.js    # логика и запросы к API
+├── images.png   # фото проекта для README
 └── README.md    # описание проекта
 ```
 
@@ -69,13 +72,8 @@ weather/
 2. Откройте `index.html` в браузере. Удобнее запускать через расширение **Live Server** в VS Code (правая кнопка на `index.html` → *Open with Live Server*).
 3. Нужен интернет, потому что данные загружаются с серверов Open-Meteo.
 
-## Макет и ссылка
-
-- Макет в Figma: _[добавьте ссылку]_
-- Сайт: _[добавьте ссылку]_
+https://drive.google.com/file/d/1F4vNIXxftqBv6xfyjt8t3zRZAAIHSJ9F/view?usp=sharing
 
 ## Источник данных
 
 Погодные данные: [Open-Meteo](https://open-meteo.com/).
-
-https://drive.google.com/file/d/1F4vNIXxftqBv6xfyjt8t3zRZAAIHSJ9F/view?usp=sharing
