@@ -77,3 +77,5 @@ weather/
 ## Источник данных
 
 Погодные данные: [Open-Meteo](https://open-meteo.com/).
+
+https://drive.google.com/file/d/1F4vNIXxftqBv6xfyjt8t3zRZAAIHSJ9F/view?usp=sharing
